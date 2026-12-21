@@ -146,14 +146,14 @@ work:
     date_end: 2020-11-30
     summary: |
       - Arduino development
-      - Measuring drift and jitter of mechanical clocks with microsecond-accuracy
+      - Measuring drift and jitter of mechanical clocks with microsecond accuracy
 
 # Skills
 # Add your own SVG icons to `assets/media/icons/`
 skills:
   - name: Technical Skills
     items:
-      - name: C/Cpp, Rust, Java, ...
+      - name: C/C++, Rust, Java, ...
         description: ''
         percent: 99
         icon: code-bracket
@@ -239,5 +239,5 @@ I am a PhD candidate with the [Systems Research Group](https://dos.cit.tum.de) a
 My research interests include virtualization with containers or virtual machines, often at their intersection with networking.
 Aside from my research, I sometimes contribute to [NixOS](https://nixos.org) as a maintainer.
 
-I interned at Nvidia (Networks SW \& Systems Architecture with [Boris Pismenny](https://borispis.github.io/), [Haggai Eran](https://haggaie.github.io/), and [Liran Liss](https://dblp.org/pid/17/179.html)) and [Nokia Bell Labs](https://www.nokia.com/bell-labs/) (advised by [Istemi Ekin Akkus](https://iakkus.github.io/) and [Ruichuan Chen](https://www.ruichuan.org/)), where I addressed the lack of confidentiality in remotely deployed network functions and container live-migration for harwdare accelerators.
+I interned at Nvidia (Networks SW \& Systems Architecture with [Boris Pismenny](https://borispis.github.io/), [Haggai Eran](https://haggaie.github.io/), and [Liran Liss](https://dblp.org/pid/17/179.html)) and [Nokia Bell Labs](https://www.nokia.com/bell-labs/) (advised by [Istemi Ekin Akkus](https://iakkus.github.io/) and [Ruichuan Chen](https://www.ruichuan.org/)), where I addressed the lack of confidentiality in remotely deployed network functions and container live-migration for hardware accelerators.
 

@@ -36,9 +36,9 @@ sections:
       subtitle: ''
       text: |-
         I do research around virtualized systems and networking.
-        Motivated by my work on server management/DevOps/NixOS i enjoy building tools for containers and improve VMs.
+        Motivated by my work on server management/DevOps/NixOS I enjoy building tools for containers and improving VMs.
 
-        My research focuses on the intersection of VMs and networking, codesigning VM networking, drivers, and emulators.
+        My research focuses on the intersection of VMs and networking, co-designing VM networking, drivers, and emulators.
     design:
       columns: '1'
   # - block: collection

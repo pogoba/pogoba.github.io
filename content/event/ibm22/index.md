@@ -12,7 +12,7 @@ event: Invited talk at IBM Watson Research Center
 #   postcode: '94305'
 #   country: United States
 
-summary: Invited Talk at IBM Watson Research Center
+summary: Invited talk at IBM Watson Research Center
 abstract: ''
 
 # Talk start and end times.

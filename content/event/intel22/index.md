@@ -12,7 +12,7 @@ event: Invited talk at Intel Labs - Datacenter Security Group
 #   postcode: '94305'
 #   country: United States
 
-summary: Invited Talk at Intel Labs - Datacenter Security Group
+summary: Invited talk at Intel Labs - Datacenter Security Group
 abstract: ''
 
 # Talk start and end times.
