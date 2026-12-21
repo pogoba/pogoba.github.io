@@ -229,5 +229,5 @@ I am a PhD candidate with the [Systems Research Group](https://dos.cit.tum.de) a
 My research interests include virtualization with containers or virtual machines, often at their intersection with networking.
 Aside from my research, I sometimes contribute to [NixOS](https://nixos.org) as a maintainer.
 
-In the past, I interned at [Nokia Bell Labs](https://www.nokia.com/bell-labs/), advised by [Istemi Ekin Akkus](https://iakkus.github.io/) and [Ruichuan Chen](https://www.ruichuan.org/), where I addressed the I/O performance gap imposed by hardware confidentiality onto virtual machines.
+I interned at Nvidia (Networks SW \& Systems Architecture with [Boris Pismenny](https://borispis.github.io/), [Haggai Eran](https://haggaie.github.io/), and [Liran Liss](https://dblp.org/pid/17/179.html)) and [Nokia Bell Labs](https://www.nokia.com/bell-labs/) (advised by [Istemi Ekin Akkus](https://iakkus.github.io/) and [Ruichuan Chen](https://www.ruichuan.org/)), where I addressed the lack of confidentiality in remotely deployed network functions and container live-migration for harwdare accelerators.
 
