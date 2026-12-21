@@ -100,6 +100,16 @@ work:
     # summary: |
     #   - Contributing to [Vmsh [EuroSys'22]](/#papers)
     #   - Virtual device development for KVM
+  - position: Internship
+    company_name: Nvidia
+    company_url: https://www.nvidia.com/
+    company_logo: ''
+    date_start: 2026-09-01
+    date_end: 2027-02-28
+    summary: |
+      - Networking Software & Systems Architecture
+      - Mentored by <a href="https://borispis.github.io/">Boris Pismenny</a>, <a href="https://haggaie.github.io/">Haggai Eran</a>, and <a href="https://dblp.org/pid/17/179.html">Liran Liss</a>
+      - Topic: Container live-migration for RDMA-based AI workloads
   - position: Research Internship
     company_name: Nokia Bell Labs
     company_url: https://www.nokia.com/bell-labs/
