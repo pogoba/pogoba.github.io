@@ -34,7 +34,7 @@ profiles:
     url: 'mailto:okelmann@cit.tum.de'
     label: E-mail Me
   - icon: brands/github
-    url: https://github.com/pogobanane
+    url: https://github.com/pogoba
   - icon: brands/x
     url: https://twitter.com/peterokelmann
   # - icon: brands/instagram
@@ -69,7 +69,7 @@ education:
     summary: |
       Thesis: Building lightweight VMs for Function as a Service
 
-      Artifact: Container-like debuggability for minimal lambda-function VMs: <a href="https://github.com/pogobanane/lambda-pirate">λ🏴‍☠️ lambda-pirate</a> (see also <a href="/#papers">Vmsh [EuroSys'22]</a>)
+      Artifact: Container-like debuggability for minimal lambda-function VMs: <a href="https://github.com/pogoba/lambda-pirate">λ🏴‍☠️ lambda-pirate</a> (see also <a href="/#papers">Vmsh [EuroSys'22]</a>)
     #   GPA: 3.8/4.0
 
     #   Courses included:
